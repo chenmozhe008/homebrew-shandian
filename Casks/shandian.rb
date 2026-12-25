@@ -1,9 +1,9 @@
 cask "shandian" do
   arch arm: "AppleSilicon", intel: "Intel"
 
-  version "1.2.0"
-  sha256 arm:   "da01064d042925eaa6555db0316de2190f505ca498bc3c5c36a8243b31d32de2",
-         intel: "9e6f26a72b0418ef19132e0e6de260fe6f8a117613155680ff7316e6bc37c206"
+  version "1.3.0"
+  sha256 arm:   "c2296365532caadacd610a2f0cbb5c90f4a667f551def61c9c69fa1f3789eae0",
+         intel: "ca608a2c269c2269b0aa0e4b0f2354c18c396ea01170cbe486f7b761b84a3eb3"
 
   url "https://github.com/chenmozhe008/shandian-download/releases/download/v#{version}/Shandian-#{version}-#{arch}.zip"
   name "闪电全能下载"
